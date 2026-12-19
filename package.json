@@ -1,0 +1,30 @@
+{
+  "name": "driving-school-survey",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "next": "16.3.4",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "typescript": "5",
+    "@prisma/client": "6.19.3",
+    "@prisma/adapter-pg": "7.10.0",
+    "pg": "8.23.0",
+    "@supabase/supabase-js": "2.115.0",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "prisma": "6.19.3",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4",
+    "@types/react": "latest",
+    "@types/node": "latest",
+    "@types/pg": "latest"
+  }
+}
