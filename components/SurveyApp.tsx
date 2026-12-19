@@ -814,9 +814,9 @@ export default function App(){
                 </p>
               </div>
               <div className="ml-auto flex flex-wrap gap-2">
-                <button onClick={exportCsv} className="flex min-h-[52px] items-center gap-2 rounded-full px-5 font-bold text-white" style={{background:'var(--grad)'}}>
+                {/*  <button onClick={exportCsv} className="flex min-h-[52px] items-center gap-2 rounded-full px-5 font-bold text-white" style={{background:'var(--grad)'}}>
                   <Download size={18}/> Export CSV
-                </button>
+                </button> */}
                 <button onClick={()=>{setView('survey');setStep(0);}} className="flex min-h-[52px] items-center gap-2 rounded-full border-2 px-5 font-semibold" style={{borderColor:'var(--line)',background:'var(--surface)'}}>
                   Take the survey
                 </button>
